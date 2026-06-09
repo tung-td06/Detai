@@ -1,0 +1,8 @@
+{
+  "name": "garak-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "desktop": "npm --prefix garak-desktop run dev"
+  }
+}
